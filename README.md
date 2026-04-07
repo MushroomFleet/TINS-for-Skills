@@ -618,3 +618,11 @@ If you use this codebase in your research or project, please cite:
 [⭐ Star this repo](https://github.com/YourOrg/tins-and-skills) | [🐦 Share on Twitter](https://twitter.com/intent/tweet?text=Check%20out%20TINS%20%26%20Claude%20Skills!) | [💬 Join Discord](https://discord.com/invite/uubQXhwzkj)
 
 </di
+
+---
+
+## Support This Project
+
+If you found this useful, please **star the repo** — it helps others discover it!
+
+[![Star on GitHub](https://img.shields.io/github/stars/MushroomFleet/TINS-for-Skills?style=social)](https://github.com/MushroomFleet/TINS-for-Skills)
